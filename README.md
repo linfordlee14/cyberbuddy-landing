@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CyberBuddy Landing Page
 
-## Getting Started
+Your Personal Cybersecurity Mentor in Your Pocket
 
-First, run the development server:
+## 🚀 Quick Start
 
+### 1. Install Dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Run Development Server
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Open Browser
+Navigate to: http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 What's Included
 
-## Learn More
+- ✅ Next.js 14 with App Router
+- ✅ TypeScript
+- ✅ Tailwind CSS
+- ✅ Framer Motion animations
+- ✅ Lucide React icons
+- ✅ 7 complete sections
+- ✅ Mobile responsive
+- ✅ Ready to deploy
 
-To learn more about Next.js, take a look at the following resources:
+## 🌐 Deploy to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin YOUR_REPO_URL
+git push -u origin main
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Then go to https://vercel.com and import your repo.
 
-## Deploy on Vercel
+## 📁 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+├── app/
+│   ├── layout.tsx       # Root layout
+│   ├── page.tsx         # Main page
+│   └── globals.css      # Global styles
+├── components/
+│   ├── Hero.tsx         # Hero section
+│   ├── Problem.tsx      # Problem section
+│   ├── Solution.tsx     # Solution section
+│   ├── Features.tsx     # Features grid
+│   ├── Pricing.tsx      # Pricing cards
+│   ├── CTA.tsx          # Signup form
+│   └── Footer.tsx       # Footer
+└── public/              # Static assets
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ✏️ Customization
+
+Edit the component files in `/components` to customize text, colors, or layout.
+
+Colors are defined in `tailwind.config.js`:
+- cyberbuddy-blue: #0066FF
+- cyberbuddy-dark-blue: #0033CC
+- success-green: #00C853
+- warning-orange: #FF6F00
+- alert-red: #D32F2F
+
+## 📧 Contact
+
+**Creator**: Linford Musiyambodza
+**Email**: linfordlee14@gmail.com
+**Portfolio**: https://linford-musiyambodza.vercel.app
+
+## 📄 License
+
+MIT License - feel free to use for your project!
